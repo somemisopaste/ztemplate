@@ -26,9 +26,6 @@ jobs:
           registry: ghcr.io
           username: ${{ github.repository_owner }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      - name: Setup missing directories and files on the runner
-        run: |
-          touch ~/.gitconfig
       - name: Prepare container
         uses: devcontainers/ci@v0.3
         with:
@@ -62,10 +59,6 @@ jobs:
           registry: ghcr.io
           username: ${{ github.repository_owner }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      - name: Setup missing directories and files on the runner
-        run: |
-          mkdir -p ~/.ssh
-          touch ~/.gitconfig
       - name: Prepare container
         uses: devcontainers/ci@v0.3
         with:
@@ -103,9 +96,6 @@ jobs:
           registry: ghcr.io
           username: ${{ github.repository_owner }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      - name: Setup missing directories and files on the runner
-        run: |
-          touch ~/.gitconfig
       - name: Prepare container
         uses: devcontainers/ci@v0.3
         with:

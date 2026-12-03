@@ -5,8 +5,9 @@
 
 #pragma once
 
-#include <zephyr/kernel.h>
-#include <zephyr/logging/log.h>
-
+// Load the host pthread headers before Zephyr defines __unused.
 #include <gtest/gtest.h>
 #include <gmock/gmock.h>
+
+#include <zephyr/kernel.h>
+#include <zephyr/logging/log.h>

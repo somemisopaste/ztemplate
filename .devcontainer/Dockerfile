@@ -1,1 +1,1 @@
-FROM ghcr.io/paradajz/zenv:88519a7da4194a6a51ea0de5c439cd9441b07a83
+FROM ghcr.io/somemisopaste/zenv:f160ee58c61eda0e72f391f87ba77f5a15ac3795
